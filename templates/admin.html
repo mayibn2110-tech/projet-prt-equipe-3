@@ -1,0 +1,1 @@
+<h1>Admin</h1><h2>Membres</h2>{% for m in membres %}<p>{{m['nom']}} ({{m['role']}}) <a href='/admin/delete_membre/{{m['id']}}'>Supprimer</a></p>{% endfor %}<h2>Annonces</h2>{% for a in annonces %}<p>{{a['titre']}} <a href='/admin/delete_annonce/{{a['id']}}'>Supprimer</a></p>{% endfor %}

@@ -1,0 +1,1 @@
+<h1>Annonces</h1>{% for a in annonces %}<div><h3>{{a['titre']}}</h3><p>{{a['contenu']}}</p>{% if a['fichier'] %}<a href='{{ url_for('download_file', fname=a['fichier']) }}'>Fichier</a>{% endif %}</div>{% endfor %}
